@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "solidcraft": {
+      "command": "solidcraft-cli",
+      "args": [
+        "mcp",
+        "--headless",
+        "--require-allow-path",
+        "--allow-path",
+        "/home/darren/Desktop/neckbot-4dof_CAD"
+      ]
+    }
+  }
+}
